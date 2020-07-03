@@ -8,8 +8,6 @@ Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to g
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd7774b49-cc8a-4631-8107-aa18bf95c195%2FUntitled.png?table=block&id=1ee3e973-4ea4-4b76-bb6a-1dc082e1bcb8&width=1250&cache=v2)
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd7774b49-cc8a-4631-8107-aa18bf95c195%2FUntitled.png?table=block&id=1ee3e973-4ea4-4b76-bb6a-1dc082e1bcb8&width=1250&cache=v2)
-
 1. Click on New Issue
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7363e3d6-7a5e-4bc1-8a08-dd4c58ee4d34%2FUntitled.png?table=block&id=1b52b2d4-df06-47fe-b472-dd13f8a420cc&width=960&cache=v2)
