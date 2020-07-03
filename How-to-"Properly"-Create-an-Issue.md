@@ -14,17 +14,20 @@ Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to g
 
 2. Put in a Title of the issue/ticket that is very descriptive. Add a platform tag to the title:
 
-- [Desktop]
-- [Mobile]
-- or [Desktop][Mobile]
+* [Desktop]
+* [Mobile]
+* or [Desktop][Mobile]
 
-3. Add Ticket description - It should be a user story that can be completed by the Engineers in 1/ 2 days. And please be sure to include images/gifs /videos if needed of how it should be and how it is at the moment of description. 
+3. Add Ticket description:
+*  Environment, 
+*  Steps to reproduce (STR), 
+*  Expected results, 
+*  Actual results
+
+And please be sure to include images/gifs /videos if needed of how it should be and how it is at the moment of description. 
 
 Issue example: [https://github.com/FightPandemics/FightPandemics/issues/687](https://github.com/FightPandemics/FightPandemics/issues/687)
 
- Example:
-
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F833817ca-f174-473b-80c7-97c4adba4a39%2FUntitled.png?table=block&id=862469dd-847d-4ad6-9c38-8cfac2c0c35d&width=1150&cache=v2)
 
 ### 3. Add appropriate labels
 
@@ -53,6 +56,8 @@ b. For features, be sure to tag the feature to the corresponding name in the che
 
 ### 5. Submit new issue
 
-1. Verify issue gets added in the FightPandemics board under New column in the board.
+1. Important: Before adding a new bug, please check carefully if there has already been a ticket created for the same issue.
+
+2. Verify issue gets added in the FightPandemics board under New column in the board.
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F65361e52-2f71-454f-99f8-e0e10bd4fd0d%2FUntitled.png?table=block&id=d64663db-3b9f-4efb-bcc1-db51af1ecb19&width=670&cache=v2)
