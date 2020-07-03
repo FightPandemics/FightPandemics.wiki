@@ -12,7 +12,11 @@ Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to g
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7363e3d6-7a5e-4bc1-8a08-dd4c58ee4d34%2FUntitled.png?table=block&id=1b52b2d4-df06-47fe-b472-dd13f8a420cc&width=960&cache=v2)
 
-2. Put in a Title of the issue/ticket that is very descriptive
+2. Put in a Title of the issue/ticket that is very descriptive. Add a platform tag to the title:
+
+- [Desktop]
+- [Mobile]
+- or [Desktop][Mobile]
 
 3. Add Ticket description - It should be a user story that can be completed by the Engineers in 1/ 2 days. And please be sure to include images/gifs /videos if needed of how it should be and how it is at the moment of description. 
 
