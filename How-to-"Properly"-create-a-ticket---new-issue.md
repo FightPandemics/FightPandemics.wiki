@@ -4,7 +4,7 @@ Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to g
 
 1. Go to the repo: [https://github.com/FightPandemics/FightPandemics](https://github.com/FightPandemics/FightPandemics) for Web Mobile / Web Desktop issues
 
-![](https://share.getcloudapp.com/BluOb1W2)
+![](https://share.getcloudapp.com/BluOb1W2?collection_id=XJfGxA)
 
 
 ### **2.** Once logged in, navigate to issues and create an issue
