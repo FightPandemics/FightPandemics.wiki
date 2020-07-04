@@ -4,6 +4,8 @@ Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to g
 
 1. Go to the repo: [https://github.com/FightPandemics/FightPandemics](https://github.com/FightPandemics/FightPandemics) for Web Mobile / Web Desktop issues
 
+![New Issue](https://share.getcloudapp.com/BluOb1W2)
+
 ### **2.** Once logged in, navigate to issues and create an issue
 
 ![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd7774b49-cc8a-4631-8107-aa18bf95c195%2FUntitled.png?table=block&id=1ee3e973-4ea4-4b76-bb6a-1dc082e1bcb8&width=1870&cache=v2)
