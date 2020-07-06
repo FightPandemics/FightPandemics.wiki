@@ -1,6 +1,6 @@
 ### **1. Log in to Github**
 
-Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to get added to the FightPandemics Project in GitHub
+Please contact @Indira Bhowmick or @Manuel Gonzalez Alzuru🥑 to get added to the FightPandemics Project in GitHub
 
 1. Go to the repo: [https://github.com/FightPandemics/FightPandemics](https://github.com/FightPandemics/FightPandemics) for Web Mobile / Web Desktop issues
 
