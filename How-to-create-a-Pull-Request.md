@@ -31,22 +31,22 @@ i.e `This PR resolves #182`
 
 - Check the files that you are committing are the only changes that you want to add. DO NOT modify the `package.json` or `package-lock.json` files, unless you are adding a new library that is needed for the service/feature.
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F45c80781-537b-4111-9090-0494fd618707%2FScreen_Shot_2020-04-30_at_4.30.48_PM.png?table=block&id=38ca25e7-5877-4485-812d-64fee0f946e5&width=3730&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/JruLprWJ/Image%202020-07-06%20at%207.29.20%20AM.png?v=b2cf51ec55293c794e7799290a69e106)
 
 ### 6. Select at least two reviewers
 
 1. Request reviews from at least 2-4 engineers (you can request me (my GH username is @idjevm)  and I will request others if you don't know who to request)
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F3c0a51f0-40b5-4c79-8f72-e00773159ba9%2FUntitled.png?table=block&id=74e22065-c6ad-44cd-b947-05a55b9582d5&width=3730&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/7KumzKmm/Image%202020-07-06%20at%207.30.29%20AM.png?v=b6c62e6a303a778deab20bea8260ba33)
 
 ### 7. Link the project
 
 1. Link the project on the right column when you are creating the PR, so that way it will be automatically removed from our backlog.
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F064c6663-f8d9-473f-afac-d2ff52ba286b%2FScreen_Shot_2020-04-30_at_4.27.54_PM.png?table=block&id=fde2dd54-3746-4042-a84f-aaac3ea4ab4f&width=3730&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/WnubmjJw/Image%202020-07-06%20at%207.31.19%20AM.png?v=cb52bcd4c1cd471c3c053b73ced303eb)
 
 ### 8. Click on "Create a pull request" or if it is not fully ready , you can create it as a Draft Pull Request, so others can see it and suggest changes
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fb5e8d078-12bd-417d-9f57-aac3c52befcf%2FScreen_Shot_2020-04-30_at_4.31.35_PM.png?table=block&id=fddffd17-a596-4160-907e-4abf67f619f6&width=3730&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/Qwul8pkl/Image%202020-07-06%20at%207.32.15%20AM.png?v=c2ebbc7d4bf86acedbcafdfcc0cbff47)
 
 ### 9. After reviewers review your PR and everything looks good, your PR  will be merged into master! 🌟
