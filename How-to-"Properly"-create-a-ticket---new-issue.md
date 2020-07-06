@@ -9,11 +9,11 @@ Please contact @Indira Bhowmick @Annie Giang or @Manuel Gonzalez Alzuru🥑 to g
 
 ### **2.** Once logged in, navigate to issues and create an issue
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fd7774b49-cc8a-4631-8107-aa18bf95c195%2FUntitled.png?table=block&id=1ee3e973-4ea4-4b76-bb6a-1dc082e1bcb8&width=1870&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/jkuQANX0/Image%202020-07-06%20at%205.21.50%20AM.png?v=1fe1c3526569029df057aa6e6c65b67b)
 
 1. Click on New Issue
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F7363e3d6-7a5e-4bc1-8a08-dd4c58ee4d34%2FUntitled.png?table=block&id=1b52b2d4-df06-47fe-b472-dd13f8a420cc&width=1870&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/rRulgxQO/Image%202020-07-06%20at%205.22.27%20AM.png?v=f3d26da2b644bbf400cf5848421ec1a1)
 
 2. Put in a Title of the issue/ticket that is very descriptive. Add a platform tag to the title:
 
@@ -36,11 +36,11 @@ Issue example: [https://github.com/FightPandemics/FightPandemics/issues/687](htt
 
 1. Click on labels
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fdb2cbcf6-f606-45de-a47b-effd7e1a3739%2FUntitled.png?table=block&id=3fea78ea-0a2a-4a84-b32a-1c8aae8c98db&width=860&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/P8ue2PNE/Image%202020-07-06%20at%205.23.11%20AM.png?v=3a5a59bae5a70fc59f3d832fa055b1b5)
 
 2. Add appropriate labels to the tickets for tracking and need for automation
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F00c9f864-84d9-4d66-8fc9-f595f064f9db%2FUntitled.png?table=block&id=b9e74b69-f267-48fe-b6db-a9ece6bb35b1&width=580&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/RBuqrpBy/Image%202020-07-06%20at%205.23.28%20AM.png?v=3440830c56aa0ba9d065da9600402084)
 
 3. If any labels are missing, feel free to create new ones
 
@@ -55,7 +55,7 @@ b. For features, be sure to tag the feature to the corresponding name in the che
 1. Link the issue to the FightPandemics Project, you should be able to see this on the right side when you are creating the issue.
 2. To assign, you should be able to see the assigned box above where you have to link the project, make sure you are familiar with the project managers and their respective GitHub usernames
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F2ea222d0-bc33-4abe-a5bb-e9b7e0f6d0cd%2FUntitled.png?table=block&id=6bfb2eec-9682-4d8e-973c-dfae1292be7d&width=580&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/wbuWDpvx/Image%202020-07-06%20at%205.23.42%20AM.png?v=cfec6aea483cce365bab57dcf072a5a3)
 
 ### 5. Submit new issue
 
@@ -63,4 +63,4 @@ b. For features, be sure to tag the feature to the corresponding name in the che
 
 2. Verify issue gets added in the FightPandemics board under New column in the board.
 
-![](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F65361e52-2f71-454f-99f8-e0e10bd4fd0d%2FUntitled.png?table=block&id=d64663db-3b9f-4efb-bcc1-db51af1ecb19&width=670&cache=v2)
+![](https://p81.f1.n0.cdn.getcloudapp.com/items/6qu2b4Ny/Image%202020-07-06%20at%205.23.58%20AM.png?v=271b8736c4d3bea7f64f8acba891724d)
