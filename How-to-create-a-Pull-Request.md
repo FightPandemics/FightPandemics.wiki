@@ -49,4 +49,4 @@ i.e `This PR resolves #182`
 
 ![](https://p81.f1.n0.cdn.getcloudapp.com/items/Qwul8pkl/Image%202020-07-06%20at%207.32.15%20AM.png?v=c2ebbc7d4bf86acedbcafdfcc0cbff47)
 
-### 9. After reviewers review your PR and everything looks good, your PR  will be merged into master! 🌟
+### 9. After reviewers review your PR and everything looks good, your PR  will be merged into `rc/v1.1` branch! 🌟
