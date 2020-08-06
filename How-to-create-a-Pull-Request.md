@@ -2,13 +2,13 @@
 
 #### Before you create a new branch, make sure you have done a `git pull origin staging` to have the latest changes from the remote branch
 
-- Name your branch `feature/<branchname>`, where `<branchname>` is the name you want to add (this can be whatever), if it is a change that can be tested on the build and is visible, please be sure to do so. Do not include underscores on your branch name, this will cause the branch not to be deployed on the Build URL and/or skip some checks. Name your branch i.e `feature/create-xyz-page` or `feature/fix-xyz-bug`, these are just examples, as long as you have the `feature/` on the beginning and no underscores then you should be good to go.
+- Name your branch `feature/<issuenumber>`, where `<issuenumber>` is the issue number of what you are working on. If it is a change that can be tested on the Build URL and is visible, please be sure to do follow the naming convention to ensure that there will be a build URL. Do not include underscores on your branch name, this will cause the branch not to be deployed on the Build URL and/or skip some checks. As long as you have the `feature/` prefix + the `issuenumber` on the beginning and no underscores then you should be good to go. Please do not create a branch with a name that is longer than 40 chars, this will cause terraform to break when building the PR review.
 - Check the files that you are committing are the only changes that you want to add. DO NOT modify the `package.json` or `package-lock.json` files, unless you are adding a new library that is needed for the service/feature.
 
-    `git push --set-upstream origin feature/<BRANCH-NAME-HERE>`
+    `git push --set-upstream origin feature/<issuenumberhere>`
 
-- Make sure the format of your branch is `feature/<BRANCH-NAME-HERE>`
-    - If it's not, on the same branch, run `git checkout -b feature/<BRANCH-NAME-HERE>`
+- Make sure the format of your branch is `feature/<issuenumberhere>`
+    - If it's not, on the same branch, run `git checkout -b feature/<issuenumberhere>`
     - Then push it to GitHub with the first command above
 
 ### 2. Go to the repo, you should see your push in the "Pull requests" tab, then click "Compare & pull request"
