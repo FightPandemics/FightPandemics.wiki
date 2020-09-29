@@ -17,7 +17,7 @@
 
 ### 3. Add a meaningful title using the issue number(s) & resolution, e.g. `#1234 - Create Private Message Models` and follow the instructions in the text body which are also to ensure you have followed all the steps needed
 
-![](https://p81.f1.n0.cdn.getcloudapp.com/items/12uNRZ7g/Image%202020-07-03%20at%204.09.16%20AM.png?v=44f6c83c1b114e6c1a60ffa45468a281)
+![](https://user-images.githubusercontent.com/10546720/94560163-3c66fc00-0230-11eb-8463-90870d6957e9.png)
 
 ### 4.  Link it to the respective issue
 
