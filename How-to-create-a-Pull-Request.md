@@ -2,20 +2,20 @@
 
 #### Before you create a new branch, make sure you have done a `git pull origin staging` to have the latest changes from the remote branch
 
-- Name your branch `feature/<issuenumber>`, where `<issuenumber>` is the issue number of what you are working on (i.e `feature/1234`). If it is a change that can be tested on the Build URL and is visible, please be sure to follow the naming convention to ensure that there will be a build URL. As long as you have the `feature/` prefix + the `issuenumber` on the beginning and no underscores then you should be good to go. Please do not create a branch with a name that is longer than 40 chars, this will cause terraform to break when building the Build URL.
+- Name your branch `feature/<issuenumber-resolution>`, where `<issuenumber-resolution>` includes the number of the issue to be resolved and the resolution briefly described (e.g. `feature/1234-create-message-models`). The build URL will be created from a sanitized branch name (disallowed subdomain characters stripped out) & truncated to the first 40 characters so be as brief as possible in the naming. The prefix `feature/` (or `hotfix/`) is required for the review branch to built so be sure to include it.
 - Check the files that you are committing are the only changes that you want to add. DO NOT modify the `package.json` or `package-lock.json` files, unless you are adding a new library that is needed for the service/feature.
 
-    `git push --set-upstream origin feature/<issuenumberhere>`
+    `git push --set-upstream origin feature/<issuenumber-resolution>`
 
-- Make sure the format of your branch is `feature/<issuenumberhere>`
-    - If it's not, on the same branch, run `git checkout -b feature/<issuenumberhere>`
+- Make sure the format of your branch is `feature/<issuenumber-resolution>`
+    - If it's not, on the same branch, run `git checkout -b feature/<issuenumber-resolution>`
     - Then push it to GitHub with the first command above
 
 ### 2. Go to the repo, you should see your push in the "Pull requests" tab, then click "Compare & pull request"
 
 ![](https://p81.f1.n0.cdn.getcloudapp.com/items/NQug4Gx1/Image%202020-07-03%20at%204.02.43%20AM.png?v=c70c75889e1130681e9ddc03df7f5bf5)
 
-### 3. Add a meaningful title and follow the instructions in the text body which are also to ensure you have followed all the steps needed
+### 3. Add a meaningful title using the issue number(s) & resolution, e.g. `#1234 - Create Private Message Models` and follow the instructions in the text body which are also to ensure you have followed all the steps needed
 
 ![](https://p81.f1.n0.cdn.getcloudapp.com/items/12uNRZ7g/Image%202020-07-03%20at%204.09.16%20AM.png?v=44f6c83c1b114e6c1a60ffa45468a281)
 
