@@ -8,6 +8,7 @@
     `git push --set-upstream origin feature/<issuenumber-resolution>`
 
 - Make sure the format of your branch is `feature/<issuenumber-resolution>`
+    - Please make sure branch name is not too long. Keep it simple and short else it may create issues. 
     - If it's not, on the same branch, run `git checkout -b feature/<issuenumber-resolution>`
     - Then push it to GitHub with the first command above
 
